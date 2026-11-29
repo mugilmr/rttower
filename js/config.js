@@ -52,5 +52,5 @@ window.LODGE = {
 
   // ---- Google Sheet control (optional, see GUIDE.md step 3) ----
   // Paste the "Publish to web → CSV" link of your settings sheet here.
-  sheetCsvUrl: ""
+  sheetCsvUrl: "https://docs.google.com/spreadsheets/d/e/2PACX-1vSjzCc_uFIQ5P-WFhHTLGqHre3sA43QEEPpLUxPq_Xr4mxT3ox488l0pqkKX1voLRvxZpeVXUiQF8in/pub?gid=0&single=true&output=csv"
 };
